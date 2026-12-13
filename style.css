@@ -1,0 +1,24 @@
+:root{--bg:#eef2f3;--card:#fff;--ink:#132a33;--mute:#536a72;--line:#cbd7da;--acc:#00736b;--add:#d5f1df;--del:#fbdcda;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d191e;--card:#14252c;--ink:#e3eef0;--mute:#94abb2;--line:#2a424b;--acc:#43c6b9;--add:#163d29;--del:#4a2425;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d191e;--card:#14252c;--ink:#e3eef0;--mute:#94abb2;--line:#2a424b;--acc:#43c6b9;--add:#163d29;--del:#4a2425;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'IBM Plex Sans Arabic',system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{margin:0;font-size:2rem;direction:ltr}h1 span{color:var(--acc)}
+p{margin:4px 0 16px;color:var(--mute)}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:16px}
+button,input,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+button{cursor:pointer}
+nav button[aria-current=true],.go{background:var(--acc);border-color:var(--acc);color:var(--card);font-weight:600}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+label{display:block;font-weight:600;margin:10px 0 4px}
+textarea,input,pre{width:100%;direction:ltr;text-align:left;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace}
+textarea{min-height:150px;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+pre{margin:0;padding:12px;min-height:90px;max-height:420px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line);border-radius:8px;unicode-bidi:plaintext}
+ins{background:var(--add);text-decoration:none}del{background:var(--del);text-decoration:none}mark{background:var(--add);color:inherit;outline:1px solid var(--acc)}
+#msg{min-height:1.6em;margin:8px 0;color:var(--ink)}
+footer{margin-top:20px;font-size:.85rem;color:var(--mute)}
+.hint{font-size:.85rem;margin:0 0 8px}
+[hidden]{display:none}
